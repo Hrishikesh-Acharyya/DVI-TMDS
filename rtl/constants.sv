@@ -22,8 +22,8 @@ package constants;
 
   parameter logic [9:0] CTRL_00 = 10'b1101010100;
   parameter logic [9:0] CTRL_01 = 10'b0010101011;
-  parameter logic [9:0] CTRL_02 = 10'b0101010100;
-  parameter logic [9:0] CTRL_03 = 10'b1010101011;
+  parameter logic [9:0] CTRL_10 = 10'b0101010100;
+  parameter logic [9:0] CTRL_11 = 10'b1010101011;
 
   // Reduced picture width for the reduced resolution mode (320x240). For testing on pynq.
   parameter int FB_WIDTH = 320;

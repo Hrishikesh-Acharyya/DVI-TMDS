@@ -1,5 +1,4 @@
 module tmds_encoder
-import constants::*;
                     (input logic [7:0] word,
                      input logic clk,
                      input logic rst_n,
