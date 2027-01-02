@@ -43,6 +43,8 @@ package constants;
   parameter bit H_SYNC_POL = 1'b0;
   parameter bit V_SYNC_POL = 1'b0;
 
+  parameter PIXEL_CLK_WORD = 10'b0000011111;
+
 endpackage
 
 `default_nettype wire
