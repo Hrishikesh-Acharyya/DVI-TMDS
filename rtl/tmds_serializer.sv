@@ -41,3 +41,4 @@ always_ff @ (posedge clock_serial or negedge rst_n) begin
 end
 
 endmodule
+

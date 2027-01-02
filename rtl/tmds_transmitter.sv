@@ -50,3 +50,4 @@ tmds_serializer C_serial (.clock_serial(clk_serial), .rst_n(rst_n), .word(PIXEL_
         
 
 endmodule
+

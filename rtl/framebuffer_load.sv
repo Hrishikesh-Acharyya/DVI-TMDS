@@ -36,3 +36,4 @@ assign B = data_enable ? pixel[7:0]   : 8'h00;
 
 
 endmodule
+

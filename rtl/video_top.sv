@@ -19,7 +19,7 @@ raster_tracker tracker(.rst_n(rst_n), .clk(clk_pixel), .Hsync(Hsync),
                        .Vsync(Vsync), .data_enable(data_enable), .x_tracker(x),
                        .y_tracker(y));
 
-framebuffer_load framebuffer (.clk(clk_pixel), .x(x), .y(y), .data_enable(data_enable),
+framebuffer_load pixel_data (.clk(clk_pixel), .x(x), .y(y), .data_enable(data_enable),
                               .R(R), .G(G), .B(B));
 
 tmds_transmitter transmitter (.clk_pixel(clk_pixel), .clk_serial(clk_serial), .rst_n(rst_n),
@@ -27,3 +27,4 @@ tmds_transmitter transmitter (.clk_pixel(clk_pixel), .clk_serial(clk_serial), .r
                               .channel_0(channel_0), .channel_1(channel_1), .channel_2(channel_2),
                               .channel_C(channel_C));
 endmodule
+
