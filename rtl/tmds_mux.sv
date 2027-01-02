@@ -9,10 +9,31 @@ import constants::*;
                 output logic [9:0] data_out
               );
 
+logic data_enable_d;
+logic [1:0] ctrl_d;
+
+always_ff @ (posedge clk or negedge rst_n) begin
+
+  if(!rst_n) begin
+
+    ctrl_d <= '0;
+    data_enable_d <= 0;
+
+  end
+
+  else begin
+
+    data_enable_d <= data_enable;
+    ctrl_d <= ctrl;
+
+  end
+
+end
+
 
 always_comb begin
 
-  if(data_enable) begin
+  if(data_enable_d) begin
 
     data_out = encoded_word;
 
@@ -20,7 +41,7 @@ always_comb begin
 
   else begin
 
-    case (ctrl)
+    case (ctrl_d)
 
       2'b00: data_out = CTRL_00;
       2'b01: data_out = CTRL_01;
